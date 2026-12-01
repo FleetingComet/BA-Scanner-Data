@@ -54,8 +54,6 @@ class Student:
     ArmorType: str
     School: str
     Club: str
-    # WeaponImg: str
-    # CollectionBG: str
 
 
 @dataclass(frozen=True)

@@ -143,13 +143,13 @@ def download_images(data_type: str | None = None) -> bool:
                 _download_file(url, IMAGES_DIR / folder / name, session, failures)
                 continue
             # Discover school assets from current students.json rather than a static list.
-            # An unknown school is NOT immediately mapped to ETC: try its own icon first.
+            # An unknown school is NOT immediately mapped to Error: try its own icon first.
             exists = _download_file(
                 url, IMAGES_DIR / folder / name, session, failures, optional=True
             )
             if not exists and url not in failures:
-                print(f"[images] No icon for {name}; using ETC fallback")
-                fallback = "ETC.png"
+                print(f"[images] No icon for {name}; using Error fallback")
+                fallback = "Error.webp"
                 _download_file(
                     f"{IMAGE_BASE}schoolicon/{fallback}",
                     IMAGES_DIR / "schoolicon" / fallback,
