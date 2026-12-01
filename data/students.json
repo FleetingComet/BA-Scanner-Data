@@ -3932,5 +3932,33 @@
         "ArmorType": "Special",
         "School": "Red Winter",
         "Club": "Spec Ops No. 183"
+    },
+    {
+        "id": 10154,
+        "name": "Manami",
+        "hasBondGear": false,
+        "StarGrade": 3,
+        "DefaultOrder": 281,
+        "SquadType": "STRIKER",
+        "StyleId": null,
+        "LinkedCharacterId": null,
+        "BulletType": "Sonic",
+        "ArmorType": "Special",
+        "School": "Wildhunt",
+        "Club": "Assembly of Arts"
+    },
+    {
+        "id": 20064,
+        "name": "Urara",
+        "hasBondGear": false,
+        "StarGrade": 3,
+        "DefaultOrder": 282,
+        "SquadType": "SPECIAL",
+        "StyleId": null,
+        "LinkedCharacterId": null,
+        "BulletType": "Piercing",
+        "ArmorType": "Special",
+        "School": "Wildhunt",
+        "Club": "Assembly of Arts"
     }
 ]

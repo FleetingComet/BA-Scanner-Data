@@ -1,4 +1,25 @@
 {
+    "BulletType": {
+        "Explosion": "Explosive",
+        "Pierce": "Piercing",
+        "Mystic": "Mystic",
+        "Normal": "Normal",
+        "Sonic": "Sonic",
+        "Chemical": "Corrosive"
+    },
+    "ArmorType": {
+        "LightArmor": "Light",
+        "HeavyArmor": "Heavy",
+        "Unarmed": "Special",
+        "ElasticArmor": "Elastic",
+        "CompositeArmor": "Composite",
+        "Normal": "Normal",
+        "Structure": "Structure"
+    },
+    "SquadType": {
+        "Main": "STRIKER",
+        "Support": "SPECIAL"
+    },
     "School": {
         "Abydos": "Abydos",
         "Arius": "Arius",
@@ -18,33 +39,12 @@
         "WildHunt": "Wildhunt",
         "Odyssey": "Odyssey"
     },
-    "SquadType": {
-        "Main": "STRIKER",
-        "Support": "SPECIAL"
-    },
-    "ArmorType": {
-        "LightArmor": "Light",
-        "HeavyArmor": "Heavy",
-        "Unarmed": "Special",
-        "ElasticArmor": "Elastic",
-        "CompositeArmor": "Composite",
-        "Normal": "Normal",
-        "Structure": "Structure"
-    },
     "TacticRole": {
         "DamageDealer": "Dealer",
         "Tanker": "Tank",
         "Healer": "Healer",
         "Supporter": "Support",
         "Vehicle": "T.S."
-    },
-    "BulletType": {
-        "Explosion": "Explosive",
-        "Pierce": "Piercing",
-        "Mystic": "Mystic",
-        "Normal": "Normal",
-        "Sonic": "Sonic",
-        "Chemical": "Corrosive"
     },
     "Club": {
         "Kohshinjo68": "Problem Solver 68",
@@ -98,6 +98,7 @@
         "PublishingDepartment": "Publishing Department",
         "FoxSquad": "FOX Squad",
         "DivingClub": "Diving Club",
-        "Class183": "Spec Ops No. 183"
+        "Class183": "Spec Ops No. 183",
+        "AssemblyOfArts": "Assembly of Arts"
     }
 }
