@@ -1,4 +1,11 @@
 {
+    "TacticRole": {
+        "DamageDealer": "Dealer",
+        "Tanker": "Tank",
+        "Healer": "Healer",
+        "Supporter": "Support",
+        "Vehicle": "T.S."
+    },
     "BulletType": {
         "Explosion": "Explosive",
         "Pierce": "Piercing",
@@ -6,19 +13,6 @@
         "Normal": "Normal",
         "Sonic": "Sonic",
         "Chemical": "Corrosive"
-    },
-    "ArmorType": {
-        "LightArmor": "Light",
-        "HeavyArmor": "Heavy",
-        "Unarmed": "Special",
-        "ElasticArmor": "Elastic",
-        "CompositeArmor": "Composite",
-        "Normal": "Normal",
-        "Structure": "Structure"
-    },
-    "SquadType": {
-        "Main": "STRIKER",
-        "Support": "SPECIAL"
     },
     "School": {
         "Abydos": "Abydos",
@@ -39,12 +33,18 @@
         "WildHunt": "Wildhunt",
         "Odyssey": "Odyssey"
     },
-    "TacticRole": {
-        "DamageDealer": "Dealer",
-        "Tanker": "Tank",
-        "Healer": "Healer",
-        "Supporter": "Support",
-        "Vehicle": "T.S."
+    "ArmorType": {
+        "LightArmor": "Light",
+        "HeavyArmor": "Heavy",
+        "Unarmed": "Special",
+        "ElasticArmor": "Elastic",
+        "CompositeArmor": "Composite",
+        "Normal": "Normal",
+        "Structure": "Structure"
+    },
+    "SquadType": {
+        "Main": "STRIKER",
+        "Support": "SPECIAL"
     },
     "Club": {
         "Kohshinjo68": "Problem Solver 68",
