@@ -1,0 +1,45 @@
+{
+    "https://schaledb.com/data/en/items.min.json": {
+        "etag": "W/\"e8dc510c1152aa756139c52c57f499c8\"",
+        "sha256": "572f217fba4249c08822f4553123482c2182333b847101b8ac77e44d4ed5612f"
+    },
+    "https://schaledb.com/data/jp/items.min.json": {
+        "etag": "W/\"489483a4ab6f7186202a95b8eab099c9\""
+    },
+    "https://schaledb.com/data/cn/items.min.json": {
+        "etag": "W/\"81928641037b793163ceb33982a00374\""
+    },
+    "https://schaledb.com/data/en/students.min.json": {
+        "etag": "W/\"fbcf61954690c3593cce3580a8f9391e\"",
+        "sha256": "1e8ac2984d3861ce2bb0bf367a7ba8530dacd80aff77d0379dd8407b17955d90"
+    },
+    "__localization__": {
+        "sha256": "bf7e6109215c0db0a333c82b03d48d86a06b56413f12dee3dc14dd06bbf77999"
+    },
+    "https://schaledb.com/data/jp/students.min.json": {
+        "etag": "W/\"4c3043b26d230cf10e3eb89d8f955d15\""
+    },
+    "https://schaledb.com/data/cn/students.min.json": {
+        "etag": "W/\"04e642963e82b8dada5c448ad063e29f\""
+    },
+    "https://schaledb.com/data/en/equipment.min.json": {
+        "etag": "W/\"15a7f43ba0a09543d1cc0b5358d14033\"",
+        "sha256": "7aa374f102e75359a6f623bb05aa74addfebd27b770c874d7e3bfaa04ce35c69"
+    },
+    "https://schaledb.com/data/jp/equipment.min.json": {
+        "etag": "W/\"55a736edfabac60f48c8454f39ae695f\""
+    },
+    "https://schaledb.com/data/cn/equipment.min.json": {
+        "etag": "W/\"baecb60ab4065f1475ad62d4da816da2\""
+    },
+    "https://schaledb.com/data/en/currency.min.json": {
+        "etag": "W/\"be746f4a5b67d1ac1accc3c9da1e6a03\"",
+        "sha256": "ad79a7af91ddc2490b49b76762463c5ddc07b6e35212d3138555d8b23dfae6a0"
+    },
+    "https://schaledb.com/data/jp/currency.min.json": {
+        "etag": "W/\"77cb340d42c0af59501b7660cd1dd3a0\""
+    },
+    "https://schaledb.com/data/cn/currency.min.json": {
+        "etag": "W/\"bc89b9d81534e6b2443646160894c8e6\""
+    }
+}

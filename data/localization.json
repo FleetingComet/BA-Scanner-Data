@@ -1,11 +1,4 @@
 {
-    "TacticRole": {
-        "DamageDealer": "Dealer",
-        "Tanker": "Tank",
-        "Healer": "Healer",
-        "Supporter": "Support",
-        "Vehicle": "T.S."
-    },
     "BulletType": {
         "Explosion": "Explosive",
         "Pierce": "Piercing",
@@ -13,25 +6,6 @@
         "Normal": "Normal",
         "Sonic": "Sonic",
         "Chemical": "Corrosive"
-    },
-    "School": {
-        "Abydos": "Abydos",
-        "Arius": "Arius",
-        "Gehenna": "Gehenna",
-        "Hyakkiyako": "Hyakkiyako",
-        "Millennium": "Millennium",
-        "RedWinter": "Red Winter",
-        "Shanhaijing": "Shanhaijing",
-        "SRT": "SRT",
-        "Trinity": "Trinity",
-        "Valkyrie": "Valkyrie",
-        "ETC": "Etc.",
-        "Tokiwadai": "Tokiwadai",
-        "Sakugawa": "Sakugawa",
-        "Other": "Other",
-        "Highlander": "Highlander",
-        "WildHunt": "Wildhunt",
-        "Odyssey": "Odyssey"
     },
     "ArmorType": {
         "LightArmor": "Light",
@@ -99,6 +73,33 @@
         "FoxSquad": "FOX Squad",
         "DivingClub": "Diving Club",
         "Class183": "Spec Ops No. 183",
-        "AssemblyOfArts": "Assembly of Arts"
+        "AssemblyOfArts": "Assembly of Arts",
+        "GardeningClub": "Gardening Club"
+    },
+    "School": {
+        "Abydos": "Abydos",
+        "Arius": "Arius",
+        "Gehenna": "Gehenna",
+        "Hyakkiyako": "Hyakkiyako",
+        "Millennium": "Millennium",
+        "RedWinter": "Red Winter",
+        "Shanhaijing": "Shanhaijing",
+        "SRT": "SRT",
+        "Trinity": "Trinity",
+        "Valkyrie": "Valkyrie",
+        "ETC": "Etc.",
+        "Tokiwadai": "Tokiwadai",
+        "Sakugawa": "Sakugawa",
+        "Other": "Other",
+        "Highlander": "Highlander",
+        "WildHunt": "Wildhunt",
+        "Odyssey": "Odyssey"
+    },
+    "TacticRole": {
+        "DamageDealer": "Dealer",
+        "Tanker": "Tank",
+        "Healer": "Healer",
+        "Supporter": "Support",
+        "Vehicle": "T.S."
     }
 }
