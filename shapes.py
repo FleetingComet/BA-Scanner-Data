@@ -34,6 +34,8 @@ class Item:
     name: str
     sub_category: SubCategory | None
     tags: list[str]
+    name_jp: str | None = None
+    name_cn: str | None = None
 
 
 @dataclass(frozen=True)
@@ -54,6 +56,8 @@ class Student:
     ArmorType: str
     School: str
     Club: str
+    name_jp: str | None = None
+    name_cn: str | None = None
 
 
 @dataclass(frozen=True)
@@ -64,6 +68,8 @@ class Equipment:
     tier: int
     icon: str
     name: str
+    name_jp: str | None = None
+    name_cn: str | None = None
 
 
 @dataclass(frozen=True)
@@ -73,6 +79,8 @@ class Currency:
     icon: str
     name: str
     desc: str
+    name_jp: str | None = None
+    name_cn: str | None = None
 
 
 # ? Will use it on future idk

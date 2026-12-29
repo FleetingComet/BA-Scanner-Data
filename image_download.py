@@ -4,13 +4,14 @@ from urllib.parse import quote
 
 import requests
 
-from constant import DATA_CONFIGS, IMAGE_BASE, IMAGES_DIR
+from constant import IMAGE_BASE, IMAGES_DIR
+from datasets import DATASETS
 from school_icons import get_school_icon
 from utils import _root_path
 
 
-def _read_processed(config_key: str) -> list[dict]:
-    path = _root_path(DATA_CONFIGS[config_key]["output"])
+def _read_processed(dataset) -> list[dict]:
+    path = _root_path(dataset.output)
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
         if isinstance(data, dict):
@@ -20,7 +21,7 @@ def _read_processed(config_key: str) -> list[dict]:
         return data
     except (OSError, ValueError) as exc:
         raise RuntimeError(
-            f"Could not read processed {config_key} data at {path}: {exc}"
+            f"Could not read processed {dataset.name} data at {path}: {exc}"
         ) from exc
 
 
@@ -77,10 +78,10 @@ def _download_file(
         tmp.unlink(missing_ok=True)
 
 
-def _collect_icons(data_type: str) -> set[str]:
+def _collect_icons(dataset) -> set[str]:
     return {
         str(icon).strip()
-        for row in _read_processed(data_type)
+        for row in _read_processed(dataset)
         if (icon := _field(row, "icon", "Icon"))
     }
 
@@ -89,7 +90,7 @@ def _collect_student_assets() -> tuple[set[str], set[str]]:
     ids: set[str] = set()
     schools: set[str] = set()
 
-    for row in _read_processed("student"):
+    for row in _read_processed(DATASETS["student"]):
         sid = _field(row, "id", "Id")
         if sid is None:
             continue
@@ -103,22 +104,19 @@ def _collect_student_assets() -> tuple[set[str], set[str]]:
 
 
 def download_images(data_type: str | None = None) -> bool:
-    if data_type is not None and data_type not in {
-        "item",
-        "equipment",
-        "student",
-        "currency",
-    }:
+    if data_type is not None and data_type not in DATASETS:
         raise ValueError(f"Unknown data type: {data_type}")
     failures: list[str] = []
 
     try:
         targets = []
-        for kind in ("item", "equipment"):
-            if data_type is None or data_type == kind:
-                for icon in sorted(_collect_icons(kind)):
+        for dataset in DATASETS.values():
+            if dataset.images != "icon":
+                continue
+            if data_type is None or data_type == dataset.name:
+                for icon in sorted(_collect_icons(dataset)):
                     name = _ensure_extension(icon, ".webp")
-                    targets.append((f"{kind}/icon", name))
+                    targets.append((f"{dataset.name}/icon", name))
         if data_type is None or data_type == "student":
             ids, schools = _collect_student_assets()
             targets.extend(

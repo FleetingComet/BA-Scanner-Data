@@ -7,26 +7,13 @@ DEFAULT_BASE_URL = os.getenv("SCHALEDB_BASE_URL", "https://schaledb.com").rstrip
 DEFAULT_DATA_BASE = os.getenv(
     "SCHALEDB_DATA_BASE_URL", f"{DEFAULT_BASE_URL}/data/en"
 ).rstrip("/")
+JP_DATA_BASE = os.getenv(
+    "SCHALEDB_JP_DATA_BASE_URL", f"{DEFAULT_BASE_URL}/data/jp"
+).rstrip("/")
+CN_DATA_BASE = os.getenv(
+    "SCHALEDB_CN_DATA_BASE_URL", f"{DEFAULT_BASE_URL}/data/cn"
+).rstrip("/")
 IMAGE_BASE = f"{DEFAULT_BASE_URL}/images/"
-
-DATA_CONFIGS = {
-    "item": {
-        "filename": "items.min.json",
-        "output": "data/items.json",
-    },
-    "student": {
-        "filename": "students.min.json",
-        "output": "data/students.json",
-    },
-    "equipment": {
-        "filename": "equipment.min.json",
-        "output": "data/equipment.json",
-    },
-    "currency": {
-        "filename": "currency.min.json",
-        "output": "data/currency.json",
-    },
-}
 
 LOCALIZATION_CONFIG = {
     "filename": "localization.min.json",

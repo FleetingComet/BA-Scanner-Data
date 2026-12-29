@@ -4,6 +4,7 @@ import json
 import requests
 
 from constant import LOCALIZATION_CONFIG, STUDENT_TRANSLATION_FIELDS
+from datasets import Dataset
 from shapes import Student
 from utils import _root_path, write_json_if_changed
 
@@ -57,8 +58,9 @@ def translate_student(student: Student, translations: dict) -> Student:
     return dataclasses.replace(student, **updates)
 
 
-def translate_data(data: list, data_type: str, translations: dict) -> list:
-    """Translate data based on type."""
-    if data_type == "student" and translations:
-        return [translate_student(item, translations) for item in data]
+def translate_data(data: list, dataset: Dataset, translations: dict) -> list:
+    """Translate data if the dataset says it should be translated."""
+    if dataset.apply_localization and translations:  # noqa: SIM102
+        if dataset.name == "student":
+            return [translate_student(item, translations) for item in data]
     return data
