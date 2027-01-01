@@ -10,17 +10,17 @@
         "etag": "W/\"81928641037b793163ceb33982a00374\""
     },
     "https://schaledb.com/data/en/students.min.json": {
-        "etag": "W/\"fbcf61954690c3593cce3580a8f9391e\"",
-        "sha256": "1e8ac2984d3861ce2bb0bf367a7ba8530dacd80aff77d0379dd8407b17955d90"
+        "etag": "W/\"b037043b8a534e7e937a37400e2f2297\"",
+        "sha256": "24f49b1e888a35ba9be2c2498b41ce51b3a2ac7b1976df2e7d2ed07b0d9b176a"
     },
     "__localization__": {
         "sha256": "bf7e6109215c0db0a333c82b03d48d86a06b56413f12dee3dc14dd06bbf77999"
     },
     "https://schaledb.com/data/jp/students.min.json": {
-        "etag": "W/\"4c3043b26d230cf10e3eb89d8f955d15\""
+        "etag": "W/\"4fb005062691b07691be65353d737a24\""
     },
     "https://schaledb.com/data/cn/students.min.json": {
-        "etag": "W/\"04e642963e82b8dada5c448ad063e29f\""
+        "etag": "W/\"35d23a443348fcaddca4b3483c59dd02\""
     },
     "https://schaledb.com/data/en/equipment.min.json": {
         "etag": "W/\"15a7f43ba0a09543d1cc0b5358d14033\"",
